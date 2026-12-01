@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-ecovolt-emerald: #10B981;
+  --color-ecovolt-forest: #065F46;
+  --color-ecovolt-canvas: #F9FAFB;
+  --color-ecovolt-amber: #F59E0B;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-padding-top: 4rem;
+  }
+
+  @media (min-width: 1024px) {
+    html {
+      scroll-padding-top: 1.5rem;
+    }
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+  }
+}
+
+/* Custom Range Slider for Savings Calculator */
+input[type="range"].ecovolt-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 8px;
+  border-radius: 999px;
+  outline: none;
+}
+
+input[type="range"].ecovolt-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 24px;
+  height: 24px;
+  border-radius: 999px;
+  background: #065F46;
+  border: 3px solid #FFFFFF;
+  box-shadow: 0 2px 8px rgba(6, 95, 70, 0.35);
+  cursor: pointer;
+  transition: transform 160ms cubic-bezier(0.16, 1, 0.3, 1), background-color 160ms ease;
+}
+
+input[type="range"].ecovolt-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.1);
+  background: #10B981;
+}
+
+input[type="range"].ecovolt-slider::-moz-range-thumb {
+  width: 24px;
+  height: 24px;
+  border-radius: 999px;
+  background: #065F46;
+  border: 3px solid #FFFFFF;
+  box-shadow: 0 2px 8px rgba(6, 95, 70, 0.35);
+  cursor: pointer;
+  transition: transform 160ms cubic-bezier(0.16, 1, 0.3, 1), background-color 160ms ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

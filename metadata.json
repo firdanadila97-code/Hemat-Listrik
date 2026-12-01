@@ -1,0 +1,6 @@
+{
+  "name": "EcoVolt Indonesia",
+  "description": "Platform edukasi hemat energi, kalkulator penghematan listrik, perbandingan energi terbarukan, dan katalog perangkat rumah pintar ramah lingkungan di Indonesia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
